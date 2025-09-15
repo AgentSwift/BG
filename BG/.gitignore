@@ -1,0 +1,72 @@
+
+# macOS system files
+.DS_Store
+
+# Xcode
+*.pbxuser
+!default.pbxuser
+*.mode1v3
+!default.mode1v3
+*.mode2v3
+!default.mode2v3
+*.perspectivev3
+!default.perspectivev3
+xcuserdata/
+*.xcscmblueprint
+DerivedData/
+build/
+*.xcworkspace
+!Pods/
+
+# Swift Package Manager
+.build/
+.swiftpm/
+Package.resolved
+
+# CocoaPods
+Pods/
+Podfile.lock
+
+# Carthage
+Carthage/Build/
+
+# Fastlane
+fastlane/report.xml
+fastlane/Preview.html
+fastlane/screenshots/**/*.png
+fastlane/test_output
+
+# Test / snapshot
+test_output/
+snapshot_output/
+
+# Archives
+*.xcarchive
+*.ipa
+*.dSYM.zip
+*.dSYM
+
+# Firebase
+GoogleService-Info.plist
+
+# Symbolication
+*.symbolicated
+
+# AppCenter
+appcenter-post-clone.sh
+
+# Xcode patch files
+*.xcodeproj/*.xcuserstate
+
+# Xcode Cloud
+*.xcresults
+
+# SwiftLint
+.swiftlint.yml
+
+# JetBrains IDEs
+.idea/
+
+# Playgrounds
+timeline.xctimeline
+playground.xcworkspace
