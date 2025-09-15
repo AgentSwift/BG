@@ -9,16 +9,25 @@ import SwiftUI
 
 struct ContentView: View {
     var body: some View {
-        VStack {
-            Image(systemName: "globe")
-                .imageScale(.large)
-                .foregroundStyle(.tint)
-            Text("Hello, world!")
+        ZStack {
+            BoardView()
+            VStack {
+                Spacer()
+                DiceView()
+                    .padding(.bottom, 30)
+            }
         }
-        .padding()
+        .ignoresSafeArea()
+        .onAppear {
+            UIDevice.current.setValue(
+                UIInterfaceOrientation.landscapeLeft.rawValue,
+                forKey: "orientation"
+            )
+        }
     }
 }
 
 #Preview {
     ContentView()
+        .environmentObject(GameViewModel())
 }
